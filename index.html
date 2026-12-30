@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#101923">
+  <meta name="description" content="Project KC — third-person downtown Kansas City browser game prototype.">
+  <title>Project KC — Prototype 01</title>
+  <link rel="preconnect" href="https://cdn.babylonjs.com">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="https://cdn.babylonjs.com/babylon.js"></script>
+</head>
+<body>
+  <main id="game-shell">
+    <canvas id="renderCanvas" aria-label="Project KC 3D game" tabindex="0"></canvas>
+    <section id="hud" aria-live="polite">
+      <div class="brand">
+        <span class="brand-mark">KC</span>
+        <div><strong>PROJECT KC</strong><small>PROTOTYPE 01 · DOWNTOWN BLOCK</small></div>
+      </div>
+      <div id="status">Preparing downtown…</div>
+      <div class="help">LEFT: MOVE <span>·</span> RIGHT: LOOK</div>
+    </section>
+    <div id="joystick" aria-label="Movement joystick">
+      <div id="stick"></div>
+    </div>
+    <div id="look-hint">DRAG TO LOOK</div>
+    <button id="reset-camera" type="button">RESET CAMERA</button>
+    <div id="loading" role="status">BUILDING THE CITY…</div>
+    <div id="error" role="alert" hidden></div>
+  </main>
+  <script src="./src/main.js"></script>
+</body>
+</html>
